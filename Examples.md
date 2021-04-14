@@ -9,13 +9,14 @@
 </dl>
 
 
-<h5>➤ <code>crafter search 'item'</code></h5>
+<h5>➤ <code>crafter list 
+'item''</code></h5>
 <p></p>
 <dl>
-  <dd>➥ <code>crafter search redstone</code></dd>
-  <dd>➥ <code>crafter search stone</code></dd>
-  <dd>➥ <code>crafter search Eisenbarren</code>("Eisenbarren" is in Deutsch")</dd>
-  <dd>➥ <code>crafter search Demir kulçesi</code>("Demir kulçesi" is in Türk</dd>
+  <dd>➥ <code>crafter list redstone</code></dd>
+  <dd>➥ <code>crafter list stone</code></dd>
+  <dd>➥ <code>crafter list Eisenbarren</code>("Eisenbarren" is in Deutsch")</dd>
+  <dd>➥ <code>crafter list Demir kulçesi</code>("Demir kulçesi" is in Türk</dd>
 </dl>
 
 
