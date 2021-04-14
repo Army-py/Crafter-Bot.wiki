@@ -10,17 +10,17 @@
 
   <h3>Commands and description</h3>
   <dl>
-    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-recipe-item-amount">Recipe</a></dd>
-    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-search-item">Search</a></dd>
-    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-info-item">Item Info</a></li>
-    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-mobinfo-mob">Mob Info</a></dd>
-    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-mobs">Mobs</a></dd>
-    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-skin-username">Skin</a></dd>
-    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-names-username">Names</a></dd>
-    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-uuid-username">UUID</a></dd>
-    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-optifine">Optifine</a></dd>
-    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-translate-itemblockmob">Translate</a></dd>
-    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-enchant-enchantment">Enchantment</a></dd>
+    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-recipe-item-amountthis-command-allows-you-to-get-the-recipe-of-the-item-you-request-in-the-command">Recipe</a></dd>
+    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-search-item">Search</a></dd>
+    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-info-item">Item Info</a></li>
+    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-mobinfo-mob">Mob Info</a></dd>
+    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-mobs">Mobs</a></dd>
+    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-skin-username">Skin</a></dd>
+    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-names-username">Names</a></dd>
+    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-uuid-username">UUID</a></dd>
+    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#crafter-optifine">Optifine</a></dd>
+    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-translate-itemblockmob">Translate</a></dd>
+    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-enchant-enchantment">Enchantment</a></dd>
   </dl>
   <h3>Examples</h3>
   <dl>
