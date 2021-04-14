@@ -11,7 +11,7 @@
   <h3>Commands and description</h3>
   <dl>
     <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-recipe-item-amountthis-command-allows-you-to-get-the-recipe-of-the-item-you-request-in-the-command">Recipe</a></dd>
-    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-search-item">Search</a></dd>
+    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-list-item">List</a></dd>
     <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-info-item">Item Info</a></li>
     <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-mobinfo-mob">Mob Info</a></dd>
     <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/wiki/Commands-and-description#-crafter-mobs">Mobs</a></dd>
@@ -25,7 +25,7 @@
   <h3>Examples</h3>
   <dl>
     <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-recipe-item-amount-1">Recipe</a></dd>
-    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-search-item-1">Search</a></dd>
+    <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-search-item-1">List</a></dd>
     <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-info-item-1">Item Info</a></li>
     <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-mobinfo-mob-1">Mob Info</a></dd>
     <dd>➣ <a href="https://github.com/Army-py/Crafter-Bot/blob/main/USE.md#crafter-mobs-1">Mobs</a></dd>
